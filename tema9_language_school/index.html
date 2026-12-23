@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мовна школа — Онлайн-платформа вивчення мов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="#top" class="brand">LinguaFlow</a>
+      <nav class="main-nav" aria-label="Головна навігація">
+        <a href="#courses">Курси</a>
+        <a href="#how-it-works">Як це працює</a>
+        <a href="#teachers">Викладачі</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button type="button" class="btn btn-primary open-modal-btn" data-course="Пробний урок">
+        Записатися
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Онлайн-школа іноземних мов</p>
+          <h1>Заговоріть іноземною вже за 8 тижнів</h1>
+          <p class="lead">
+            Живі заняття в мінігрупах та індивідуально, зрозуміла граматика без зубріння
+            і розмовна практика з першого тижня.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary open-modal-btn" data-course="Безкоштовний вступний урок">
+              Спробувати безкоштовно
+            </button>
+            <a href="#courses" class="btn btn-ghost">Переглянути курси</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>4 200+</strong>
+              <span>студентів</span>
+            </div>
+            <div>
+              <strong>6 мов</strong>
+              <span>від A1 до C1</span>
+            </div>
+            <div>
+              <strong>4.9 / 5</strong>
+              <span>середня оцінка</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+            alt="Студенти спілкуються під час онлайн-заняття з мови"
+          >
+          <div class="hero-card-caption">
+            <span>Розмовні клуби щотижня</span>
+            <small>Англійська · Німецька · Польська · Іспанська</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Популярні курси</h2>
+          <p>Оберіть мову та темп — підберемо групу під ваш поточний рівень.</p>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card">
+            <div class="course-meta">
+              <span class="badge">A1 – C1</span>
+              <span class="price">2 400 грн / міс</span>
+            </div>
+            <h3>Англійська мова</h3>
+            <p>Для роботи, подорожей та впевненого спілкування в міжнародних командах.</p>
+            <button type="button" class="btn btn-secondary open-modal-btn" data-course="Англійська мова">
+              Записатися на курс
+            </button>
+          </article>
+
+          <article class="course-card">
+            <div class="course-meta">
+              <span class="badge">A1 – B2</span>
+              <span class="price">2 600 грн / міс</span>
+            </div>
+            <h3>Німецька мова</h3>
+            <p>Структурований курс із підготовкою до навчання, працевлаштування та іспитів.</p>
+            <button type="button" class="btn btn-secondary open-modal-btn" data-course="Німецька мова">
+              Записатися на курс
+            </button>
+          </article>
+
+          <article class="course-card">
+            <div class="course-meta">
+              <span class="badge">A1 – B2</span>
+              <span class="price">2 100 грн / міс</span>
+            </div>
+            <h3>Польська мова</h3>
+            <p>Практична мова для життя, університету й щоденної комунікації без мовного бар’єру.</p>
+            <button type="button" class="btn btn-secondary open-modal-btn" data-course="Польська мова">
+              Записатися на курс
+            </button>
+          </article>
+
+          <article class="course-card">
+            <div class="course-meta">
+              <span class="badge">A1 – B1</span>
+              <span class="price">2 300 грн / міс</span>
+            </div>
+            <h3>Іспанська мова</h3>
+            <p>Жива лексика, аудіювання та діалоги на реальних життєвих сценаріях.</p>
+            <button type="button" class="btn btn-secondary open-modal-btn" data-course="Іспанська мова">
+              Записатися на курс
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Як влаштоване навчання</h2>
+          <p>Простий маршрут від першого знайомства до стабільного прогресу.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Тест і пробний урок</h3>
+            <p>Визначаємо ваш рівень та цілі за 15 хвилин і знайомимося з викладачем.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Практика 2–3 рази на тиждень</h3>
+            <p>Короткі інтерактивні уроки в онлайн-класі з конспектами та словником.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Зворотний зв’язок і сертифікат</h3>
+            <p>Щомісячна перевірка прогресу та фінальний зріз знань після завершення рівня.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teachers -->
+    <section id="teachers" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Викладачі</h2>
+          <p>Практики з досвідом роботи в Україні та за кордоном.</p>
+        </div>
+
+        <div class="teachers-grid">
+          <article class="teacher-card">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
+              alt="Олена Коваль — викладачка англійської мови"
+            >
+            <h3>Олена Коваль</h3>
+            <p class="role">Англійська · 7 років досвіду</p>
+            <p>Допомагає подолати страх говоріння та готує до технічних співбесід.</p>
+          </article>
+
+          <article class="teacher-card">
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80"
+              alt="Максим Демченко — викладач німецької мови"
+            >
+            <h3>Максим Демченко</h3>
+            <p class="role">Німецька · 6 років досвіду</p>
+            <p>Пояснює складні відмінки простими схемами й тренує живе розуміння на слух.</p>
+          </article>
+
+          <article class="teacher-card">
+            <img
+              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80"
+              alt="Ірина Савчук — викладачка польської та іспанської мов"
+            >
+            <h3>Ірина Савчук</h3>
+            <p class="role">Польська та іспанська · 5 років досвіду</p>
+            <p>Робить акцент на розмовних кліше, культурі та впевненому листуванні.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="section section-muted">
+      <div class="container">
+        <div class="section-head">
+          <h2>Відгуки студентів</h2>
+          <p>Що кажуть ті, хто вже пройшов хоча б один рівень.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <p>«За два місяці перестав мовчати на мітингах англійською. Група невелика, вистачає часу кожному».</p>
+            <footer>Андрій, розробник · Англійська B1</footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <p>«Дуже зручно, що всі матеріали залишаються в одному місці, а домашки перевіряють до наступного уроку».</p>
+            <footer>Марія, студентка · Німецька A2</footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <p>«Пішла на польську перед переїздом — уже спокійно розумію документи та спілкуюся в магазинах».</p>
+            <footer>Олег, інженер · Польська A2</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>Питання та відповіді</h2>
+          <p>Коротко про формат занять, оплату та перенесення уроків.</p>
+        </div>
+
+        <div class="accordion" id="faq-accordion">
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Як визначити свій рівень перед записом?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                На першому короткому знайомстві викладач ставить кілька запитань і дає мінітест.
+                Окремо встановлювати програми не потрібно — достатньо браузера та мікрофона.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Скільки людей зазвичай у групі?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                У групах до 6 студентів, щоб кожен встигав говорити на уроці та отримувати коментарі щодо вимови.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Що буде, якщо я пропущу заняття?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Попередивши за 12 годин, можна перенести індивідуальний урок або отримати конспект і запис теми для групового.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Чи можна змінити курс або оплачувати помісячно?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Так, оплата можлива помісячно, а перейти на інший рівень чи мову можна після узгодження з куратором.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Не впевнені з вибором?</h2>
+          <p>Залиште контакти — підберемо розклад і запросимо на пробний урок.</p>
+        </div>
+        <button type="button" class="btn btn-light open-modal-btn" data-course="Консультація та підбір рівня">
+          Записатися на курс
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>LinguaFlow</strong>
+        <p>Онлайн-школа іноземних мов · hello@linguaflow.example</p>
+      </div>
+      <div class="footer-links">
+        <a href="#courses">Курси</a>
+        <a href="#teachers">Викладачі</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="enroll-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" aria-label="Закрити вікно" data-close-modal>&times;</button>
+      <h2 id="modal-title">Запис на курс</h2>
+      <p class="modal-subtitle">Обрано: <strong id="selected-course-label">Пробний урок</strong></p>
+
+      <form id="enroll-form" class="modal-form">
+        <label>
+          Ваше ім’я
+          <input type="text" name="name" required placeholder="Наприклад, Олександр">
+        </label>
+        <label>
+          Телефон або Telegram
+          <input type="text" name="contact" required placeholder="@username або +380...">
+        </label>
+        <label>
+          Мова / курс
+          <select name="course" id="modal-course-select">
+            <option value="Пробний урок">Пробний урок</option>
+            <option value="Англійська мова">Англійська мова</option>
+            <option value="Німецька мова">Німецька мова</option>
+            <option value="Польська мова">Польська мова</option>
+            <option value="Іспанська мова">Іспанська мова</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary">Надіслати заявку</button>
+      </form>
+
+      <div class="modal-success" id="modal-success" hidden>
+        <h3>Заявку прийнято</h3>
+        <p>Ми зв’яжемося з вами найближчим часом, щоб узгодити зручний час уроку.</p>
+        <button type="button" class="btn btn-secondary" data-close-modal>Гаразд</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
